@@ -6,7 +6,7 @@ Robo-advisor order splitter proof-of-concept (Node.js, Express, TypeScript).
 
 ```bash
 npm install
-cp .env.example .env   # optional; defaults are used otherwise
+cp .env.example .env   # required: dev/start load it via --env-file
 npm run dev            # watch mode
 npm run build && npm start
 npm test
