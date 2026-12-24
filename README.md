@@ -42,6 +42,14 @@ curl -X POST http://localhost:3000/api/v1/orders \
 
 Returns `201` with the amount and quantity per stock and `executeAt`. Full contract: [spec/create-order.md](spec/create-order.md).
 
+### List orders — `GET /api/v1/orders`
+
+```bash
+curl http://localhost:3000/api/v1/orders
+```
+
+Returns `200` with all stored orders, newest first: `{ count, orders }`. Full contract: [spec/list-orders.md](spec/list-orders.md).
+
 ## Dependencies
 
 | Package      | Why                                         |

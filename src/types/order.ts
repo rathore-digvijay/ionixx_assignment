@@ -17,3 +17,8 @@ export interface Order {
 	readonly createdAt: string;
 	readonly orders: readonly OrderLine[];
 }
+
+export interface OrderHistory {
+	readonly count: number;
+	readonly orders: readonly Order[];
+}

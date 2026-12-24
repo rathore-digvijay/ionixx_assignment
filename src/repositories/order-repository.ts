@@ -8,6 +8,11 @@ export class InMemoryOrderRepository {
 		this.orders.set(order.id, order);
 		return order;
 	}
+
+	/** Returns all orders, newest first. */
+	findAll(): Order[] {
+		return [...this.orders.values()].reverse();
+	}
 }
 
 export const orderRepository = new InMemoryOrderRepository();
